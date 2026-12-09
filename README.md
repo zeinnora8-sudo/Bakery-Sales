@@ -72,7 +72,7 @@ The project focuses on the following KPIs and analytical metrics:
 
 The project files, including the dataset, Power BI dashboard, project documentation, and presentation, are available through the following link:
 
-🔗 **Google Drive:** [https://drive.google.com/drive/folders/1OTXKpGG-i5HEagN9oaxQ1tgcgcbpsLbX?usp=sharing]
+🔗 **Google Drive:** [https://drive.google.com/drive/folders/1wUw7IucM1GGQSO8ycQw_ohpLjZwvFxZu?usp=sharing]
 
 ## 🛠️ Tools and Technologies
 
